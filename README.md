@@ -14,6 +14,10 @@ TransformerGuard demonstrates how transformer operating measurements can be expl
 - Feature-importance chart
 - Model evaluation on a held-out test split
 
+## Deploy online (free)
+
+[Open Streamlit Community Cloud](https://share.streamlit.io/) and sign in with GitHub. Choose **Create app**, select repository `dhayanithin2007/transformer-overload-prediction`, branch `main`, and entrypoint file `app.py`, then click **Deploy**. Streamlit will generate the public `*.streamlit.app` URL after the build succeeds. Add that generated URL here as the live demo link once deployment is complete.
+
 ## Run locally
 
 1. Install Python 3.10 or newer.
